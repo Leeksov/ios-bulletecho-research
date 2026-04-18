@@ -100,13 +100,14 @@ Assertion GNS-cert-store'а по `0x103f23c79` — `V_stristr( STEAMNETWORKINGSO
 
 Клиент не *принимает* решения о бане — только рисует то, что сказал сервер. Бан передаётся по обычному GNS-каналу и наследует защиту AES-256-GCM + X25519 выше.
 
-## 9. Целостность локального сохранения
+## 9. Локальное хранение / save
 
-Save-файлы защищены CRC32:
-- `calculate_crc32`, `verify_crc32`, `checksumEnabled`.
-- `"Restored data doesn't match checksum"` — ошибка при обнаружении tamper'а save-файла.
+См. [save-storage.ru.md](save-storage.ru.md). Кратко:
 
-Защита слабая (CRC32 не криптографический), но отсекает наивные правки save-файла hex-редактором.
+- Локальный state: `ZF3::IPreferences` → `NSUserDefaults`. Нет app-layer шифрования.
+- Облачная синхронизация: `NSUbiquitousKeyValueStore` для `secret_token` + `uuid` между устройствами под одним Apple ID.
+- Источник истины — сервер; локально хранятся только credentials логина + consent + ad-таймеры.
+- Исправление: предыдущая заметка про "CRC32 save integrity" относилась к строкам ошибок zstd, а не к save-логике — save-файл не закрыт чексуммой.
 
 ## 10. Линкованные, но по факту неиспользуемые фреймворки
 

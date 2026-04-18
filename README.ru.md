@@ -18,6 +18,9 @@
 | [crypto](crypto/README.ru.md) | Инвентарь CommonCrypto + Swift CryptoKit; UnityAds `CryptoKitHasher` |
 | [ssl-pinning](ssl-pinning/README.ru.md) | AFNetworking-style пиннинг в Chartboost/Mintegral; основной трафик игры (`ZFIosHttpDelegate`) **не** пиннится |
 | [game-context](game-context/README.ru.md) | Идентификация (Bullet Echo / KokokoGames), бэкенд-эндпоинты, модель `secret_token`, Valve GameNetworkingSockets, зашитый root CA, Vivox voice, сторонние SDK |
+| &nbsp;&nbsp;↳ [game-context/server-comms](game-context/server-comms.ru.md) | Meta (protobuf по HTTPS), match (GNS UDP), Vivox, WebViews, 33-состояний startup |
+| &nbsp;&nbsp;↳ [game-context/save-storage](game-context/save-storage.ru.md) | Локальный `ZF3::IPreferences` → NSUserDefaults; iCloud KV sync; **шифрования save-файла нет**, CRC тоже нет |
+| &nbsp;&nbsp;↳ [game-context/iap](game-context/iap.ru.md) | `ZFStoreKitWorker`: StoreKit 1, чек base64 на сервер, `finishTransaction` после grant'а |
 
 ## Главное одним абзацем
 

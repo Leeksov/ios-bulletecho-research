@@ -18,6 +18,9 @@ All addresses are the image's preferred load address (ARM64).
 | [crypto](crypto/) | CommonCrypto + Swift CryptoKit inventory; UnityAds `CryptoKitHasher` |
 | [ssl-pinning](ssl-pinning/) | AFNetworking-style pinning in Chartboost/Mintegral SDKs; primary game traffic (`ZFIosHttpDelegate`) is **not** pinned |
 | [game-context](game-context/) | Game ID (Bullet Echo / KokokoGames), backend endpoints, `secret_token` auth, Valve GameNetworkingSockets, hardcoded root CA, Vivox voice, third-party SDK roll-call |
+| &nbsp;&nbsp;↳ [game-context/server-comms](game-context/server-comms.md) | Meta (protobuf over HTTPS), match (GNS UDP), Vivox, WebViews, 33-state client startup machine |
+| &nbsp;&nbsp;↳ [game-context/save-storage](game-context/save-storage.md) | Local `ZF3::IPreferences` → NSUserDefaults; iCloud KV sync; **no save-file encryption**, no CRC |
+| &nbsp;&nbsp;↳ [game-context/iap](game-context/iap.md) | `ZFStoreKitWorker`: StoreKit 1, base64 receipt to server, `finishTransaction` after server grant |
 
 ## Key findings at a glance
 

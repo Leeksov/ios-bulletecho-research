@@ -100,13 +100,14 @@ All ban decisions come from the server:
 
 No client-side ban *decision* — the client only renders what the server says. Bans are communicated via the normal GNS session, so they inherit the AES-256-GCM + X25519 protections above.
 
-## 9. Local save integrity
+## 9. Local save / storage
 
-CRC32-based save-file integrity:
-- `calculate_crc32`, `verify_crc32`, `checksumEnabled`.
-- `"Restored data doesn't match checksum"` — error shown when save-file tampering is detected.
+See [save-storage.md](save-storage.md). Short version:
 
-Not a strong defense (CRC32 is not cryptographic), but it blocks naive binary edits of the local save.
+- Local state: `ZF3::IPreferences` → `NSUserDefaults`. No application-layer encryption.
+- Cloud sync: `NSUbiquitousKeyValueStore` for `secret_token` + `uuid` across same-Apple-ID devices.
+- Authoritative profile lives on the server; local prefs store only login credentials + consent + ad timers.
+- Correction: the earlier "CRC32 save integrity" note referred to bundled zstd error strings, not save logic — there is no save-file checksum.
 
 ## 10. Linked but apparently unused frameworks
 
