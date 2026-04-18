@@ -1,5 +1,7 @@
 # Sideload detection
 
+*Русская версия: [README.ru.md](README.ru.md).*
+
 **None found.** The binary does not check App Store provenance.
 
 ## What the strings suggest (and why they aren't what they look like)

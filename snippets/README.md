@@ -1,5 +1,7 @@
 # Decompiled snippets
 
+*Русская версия: [README.ru.md](README.ru.md).*
+
 Raw Hex-Rays output for the functions referenced throughout the writeup. File per function, keyed by address.
 
 | File | Function |

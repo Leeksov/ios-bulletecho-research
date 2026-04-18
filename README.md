@@ -5,6 +5,8 @@ Reverse-engineering notes for the main iOS binary at
 
 All addresses are the image's preferred load address (ARM64).
 
+*Русская версия: [README.ru.md](README.ru.md).*
+
 ## Scope
 
 | Area | Summary |

@@ -1,5 +1,7 @@
 # String obfuscation primitives
 
+*Русская версия: [obfuscation.ru.md](obfuscation.ru.md).*
+
 Three string-decryption routines share a one-shot pattern:
 
 ```c

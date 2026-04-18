@@ -1,5 +1,7 @@
 # Anti-debugger
 
+*Русская версия: [README.ru.md](README.ru.md).*
+
 **Short version: there isn't one.** No code path in the main binary calls `ptrace(PT_DENY_ATTACH)`, reads `kinfo_proc.p_flag & P_TRACED`, or checks `task_for_pid` / `AMFI` outputs.
 
 ## Evidence

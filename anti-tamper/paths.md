@@ -1,5 +1,7 @@
 # Decrypted path lists
 
+*Русская версия: [paths.ru.md](paths.ru.md).*
+
 Output of `scripts/decrypt_paths.py` run inside IDA. Addresses are the encrypted payloads in `.rodata`; `.data` destination buffers are decrypted lazily on first use and cached via atomic-flag guards.
 
 ## Decryption primitives

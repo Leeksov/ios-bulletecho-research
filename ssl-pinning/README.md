@@ -1,5 +1,7 @@
 # SSL Pinning
 
+*Русская версия: [README.ru.md](README.ru.md).*
+
 ## TL;DR
 
 | Subsystem | Handler | Pinning? |

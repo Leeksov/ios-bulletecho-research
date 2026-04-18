@@ -1,5 +1,7 @@
 # Anti-tamper / jailbreak detection
 
+*Русская версия: [README.ru.md](README.ru.md).*
+
 Three independent detection families are present; each is wrapped by one or more ad-SDKs and by the host app.
 
 ## 1. Swift jailbreak probe (Vungle `RTADebugger` device info)

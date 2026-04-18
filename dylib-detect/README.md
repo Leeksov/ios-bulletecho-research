@@ -1,5 +1,7 @@
 # Injected-dylib / Mach-O detection
 
+*Русская версия: [README.ru.md](README.ru.md).*
+
 Three mechanisms:
 
 ## 1. `sub_100FC43A8` — resolve address → image
