@@ -21,6 +21,7 @@
 | &nbsp;&nbsp;↳ [game-context/server-comms](game-context/server-comms.ru.md) | Meta (protobuf по HTTPS), match (GNS UDP), Vivox, WebViews, 33-состояний startup |
 | &nbsp;&nbsp;↳ [game-context/save-storage](game-context/save-storage.ru.md) | Локальный `ZF3::IPreferences` → NSUserDefaults; iCloud KV sync; **шифрования save-файла нет**, CRC тоже нет |
 | &nbsp;&nbsp;↳ [game-context/iap](game-context/iap.ru.md) | `ZFStoreKitWorker`: StoreKit 1, чек base64 на сервер, `finishTransaction` после grant'а |
+| &nbsp;&nbsp;↳ [game-context/dev-menu](game-context/dev-menu.ru.md) | Полноценное dev-меню в релизе (`PlayDebugScreen`/`MetaDebugScreen`/`DebugCharacterScreen`/`DebugOffersScreen`), кнопка HACK THE GAME, JOIN PLAYTEST, гейт — `feature_debug_switch` + серверный auth |
 
 ## Главное одним абзацем
 
