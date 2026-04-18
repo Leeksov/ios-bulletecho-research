@@ -2,6 +2,10 @@
 
 *Русская версия: [README.ru.md](README.ru.md).*
 
+Two subsections:
+- [README.md](README.md) — CommonCrypto / CryptoKit usage by call-site (this file).
+- [keys.md](keys.md) — **inventory of every hardcoded key and "key-looking" constant** in the binary (start here for secrets).
+
 Two libraries are linked: `libcommonCrypto.dylib` (BSD-style C API) and Swift `CryptoKit`. Primary consumers are the bundled ad SDKs; the game itself uses almost no crypto beyond hashing for cache keys and the HTTP client's non-pinned TLS.
 
 ## 1. Inventory by symbol
