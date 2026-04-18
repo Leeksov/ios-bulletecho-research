@@ -17,6 +17,7 @@ All addresses are the image's preferred load address (ARM64).
 | [sideload](sideload/) | No real sideload check (`appStoreInsideLoaded` is an IronSource StoreKit overlay feature, not sideload) |
 | [crypto](crypto/) | CommonCrypto + Swift CryptoKit inventory; UnityAds `CryptoKitHasher` |
 | [ssl-pinning](ssl-pinning/) | AFNetworking-style pinning in Chartboost/Mintegral SDKs; primary game traffic (`ZFIosHttpDelegate`) is **not** pinned |
+| [game-context](game-context/) | Game ID (Bullet Echo / KokokoGames), backend endpoints, `secret_token` auth, Valve GameNetworkingSockets, hardcoded root CA, Vivox voice, third-party SDK roll-call |
 
 ## Key findings at a glance
 

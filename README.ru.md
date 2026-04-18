@@ -17,6 +17,7 @@
 | [sideload](sideload/README.ru.md) | Реальной проверки sideload нет (`appStoreInsideLoaded` — это оверлей StoreKit от IronSource, а не провенанс) |
 | [crypto](crypto/README.ru.md) | Инвентарь CommonCrypto + Swift CryptoKit; UnityAds `CryptoKitHasher` |
 | [ssl-pinning](ssl-pinning/README.ru.md) | AFNetworking-style пиннинг в Chartboost/Mintegral; основной трафик игры (`ZFIosHttpDelegate`) **не** пиннится |
+| [game-context](game-context/README.ru.md) | Идентификация (Bullet Echo / KokokoGames), бэкенд-эндпоинты, модель `secret_token`, Valve GameNetworkingSockets, зашитый root CA, Vivox voice, сторонние SDK |
 
 ## Главное одним абзацем
 
