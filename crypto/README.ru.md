@@ -4,6 +4,10 @@
 
 *English: see [README.md](README.md).*
 
+Два подраздела:
+- [README.ru.md](README.ru.md) — использование CommonCrypto / CryptoKit по call-site (этот файл).
+- [keys.ru.md](keys.ru.md) — **инвентарь всех зашитых ключей и "похожих на ключи" констант** (для секретов сразу сюда).
+
 ## 1. Инвентарь по символам
 
 | API | Вызывающих |
