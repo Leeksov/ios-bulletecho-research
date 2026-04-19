@@ -48,9 +48,9 @@ The build function of the in-match debug panel (big function, `0x15d0` bytes). I
 - `debug_offer_big_DebugCharacterScreen`, `debug_offer_mid_DebugCharacterScreen` — generates "big" and "mid" sized offers targeted to the selected character.
 - `small_DebugOffersScreen_1`..`_4`, `debug_offer_big_DebugOffersScreen_`, `debug_offer_mid_DebugOffersScreen_`, `debug_offer_double_DebugOffersScreen_`, `debug_roulette_DebugOffersScreen` — offer screen prototypes under active test.
 
-## 5. The gate — `feature_debug_switch`
+## 5. Entry-point gate — unknown
 
-There is an Obj-C property that toggles the debug surface:
+The actual runtime gate that decides whether the DEBUG-menu entry-point appears in the game UI is **not identified**. An earlier draft of this doc guessed it was an Obj-C property `feature_debug_switch`:
 
 ```
 TB,N,V_feature_debug_switch          @ 0x104203e1d   (property type encoding)
@@ -59,26 +59,35 @@ feature_debug_switch                 @ 0x10426982d   (selector)
 setFeature_debug_switch:             @ 0x1042cff70   (setter)
 ```
 
-Pattern observed in remote configs is `feature_debug_switch` set to `true|false` — flipping it enables the debug menu entry points in the normal UI. That means the client ships the full debug UI and server decides who sees it.
+That was wrong. Runtime checks (via the [tweak/](../tweak/README.md)) confirm this property lives on Pangle SDK classes **`PAGFeatureCenter`** and **`PAGFeatureDurationModel`** — it is Pangle's *internal* ad-SDK debug toggle, not a Bullet Echo gate. Flipping it does not open `PlayDebugScreen` / `MetaDebugScreen`.
 
-Additional flags found:
+The real gate is plausibly one of:
 
-- `play_debug_menu.show_all_level` — if true, `PlayDebugScreen` shows the full level list; otherwise filtered.
-- `debug_mode` / `debug_mode_enabled` / `debug_bot` / `debug_all_bots` / `debug_radiuses` / `debug_element` / `debug_bomb_mismatch` / `debug_tdm_mismatch` — granular toggles (mostly consumed by the engine's BE::BattleCore and UI layers).
-- `DEBUG_MENU` at `0x103db65f1` — likely the localization key for the main "Debug Menu" entry (string table).
-- `DEBUG_PLAY` at `0x103c5f079` — protocol enum value for the play-mode debug flow.
+- A hard-coded build-variant check (debug vs. release) compiled in at build time — if so, there is no runtime flag to flip and the menu would be stripped from a proper release unless it's the same executable used internally.
+- A staff-account marker on the `secret_token` / profile returned by `Login.Response` — the client shows the menu for specific server-tagged accounts only.
+- A `GetConfig` remote-config key whose name we have not yet identified.
 
-## 6. Server-side plumbing
+Evidence for "server-tagged accounts": every dangerous RPC (`HackTheGame`, `JoinPlaytest`, `GetSecretToken`) is packaged inside `BEMetaProtocol.DebugRequest` — the presence of a `supportId` field on `GetSecretToken` is the usual shape for a staff-auth model.
 
-From [server-comms](server-comms.md):
+Other debug-related strings that *do* exist in the binary — uses not fully verified:
 
-- `BEMetaProtocol.DebugRequest.Request.HackTheGame` — admin command.
-- `BEMetaProtocol.DebugRequest.Request.JoinPlaytest` — playtest queue.
-- `BEMetaProtocol.DebugRequest.Request.GetSecretToken(supportId)` and `AnonDebugRequest.Request.GetSecretToken(supportId)` — support-tool flows to retrieve a user's `secret_token`.
-- `BEMetaProtocol.DebugRequest.Response.SecretToken{secret_token, uuid}` — the response.
-- Ancillary strings: `debug_profile`, `DEBUG_PLAY`.
+- `play_debug_menu.show_all_level` — config key; referenced inside `sub_102D1A50C` (the `PlayDebugScreen` builder). Likely toggles whether the level list is filtered once the menu is already open. Does not by itself open the menu.
+- `debug_mode` / `debug_mode_enabled` / `debug_bot` / `debug_all_bots` / `debug_radiuses` / `debug_element` / `debug_bomb_mismatch` / `debug_tdm_mismatch` — granular toggles; callers not fully audited.
+- `DEBUG_MENU` at `0x103db65f1` — string literal, only referenced from a data-only global (`0x104809d88`); no direct code xref was found, so this is most likely a localization-table entry rather than a live UI label.
+- `DEBUG_PLAY` at `0x103c5f079` — appears inside a protobuf descriptor string; likely a value of an enum in the meta-protocol's debug-playmode schema.
 
-The client always packs protobuf descriptors for these — necessary to deserialize responses — but the **server is the authority** on who can invoke them. A normal user sending `HackTheGame` presumably gets rejected.
+## 6. Server-side plumbing (schemas — not verified end-to-end)
+
+From [server-comms](server-comms.md), the `BEMetaProtocol` protobuf descriptors ship the following debug RPC shapes:
+
+- `BEMetaProtocol.DebugRequest.Request.HackTheGame`
+- `BEMetaProtocol.DebugRequest.Request.JoinPlaytest`
+- `BEMetaProtocol.DebugRequest.Request.GetSecretToken(supportId)` and `AnonDebugRequest.Request.GetSecretToken(supportId)`
+- `BEMetaProtocol.DebugRequest.Response.SecretToken{secret_token, uuid}`
+
+These are definitely part of the schema the client bundles — enough to serialize/deserialize such messages. The link between the **HACK THE GAME** UI button inside `sub_102D1A50C` and the `DebugRequest.HackTheGame` RPC on the server is inferred by name, not confirmed by cross-reference in the decompilation. The button's callback (`ptr_nullsub_4930`) resolves to a thunk not yet analyzed.
+
+Regardless: such actions are server-authed. The client unconditionally can *attempt* to send the RPC, but the server has to accept it.
 
 ## 7. Other discovered "debug" knobs
 
@@ -92,9 +101,14 @@ Not UI per se, but toggleable:
 
 ## 8. Takeaways
 
-- The game **ships a full dev/QA menu** in production builds; it is not a stripped-out build artifact.
-- Access is gated by `feature_debug_switch` (remote-config) + server auth. From a security standpoint:
-  - If `feature_debug_switch` can be flipped client-side (e.g. via NSUserDefaults manipulation or patching), the menu opens — but the dangerous actions (`HackTheGame`, `JoinPlaytest`, `GetSecretToken`) still go through the server as regular RPCs and will be rejected unless the server trusts the caller.
-  - Risk level: **display/QA** actions (level switcher, character tester, offer tester) can be reached locally without server cooperation. **State-mutating** actions require a support-role token on the server.
-- The `JoinPlaytest` path is particularly interesting: it places the player in a private MM queue (`PLAYTEST_MATCH_TYPE`) where Q&A staff can run internal matches — if a regular player can enter it, they end up facing other testers only.
-- Strings like `HACK THE GAME` and the **Hacker Medal** (`MEDAL_HACKER_TITLE`, `menu/profile/medals.psd#hacker`) suggest QA deliberately exercises the cheat path for regression testing — another reason the infrastructure is retained in release.
+- The source files (`PlayDebugScreen.cpp`, `MetaDebugScreen.*`, `DebugCharacterScreen.cpp`, `DebugOffersScreen.cpp`) and the `debug_menu.fla` asset **are compiled into the production binary** — these are not stripped artifacts. The decompiled `sub_102D1A50C` builds a real UI panel with live buttons.
+- **The entry-point gate that decides whether the DEBUG-menu button actually appears on the main UI was not identified.** Candidate earlier guessed (`feature_debug_switch`) is a Pangle-SDK property, not the game's.
+- Server-authed debug RPCs (`HackTheGame`, `JoinPlaytest`, `GetSecretToken`) have their schema in the client but acceptance lives on the server.
+- The `JoinPlaytest` path would place the player in a private MM queue (`PLAYTEST_MATCH_TYPE`) if the server accepts — opening it client-side should yield an empty queue unless the server treats the caller as staff.
+- Strings like `HACK THE GAME` and the **Hacker Medal** (`MEDAL_HACKER_TITLE`, `menu/profile/medals.psd#hacker`) suggest QA exercises the cheat path for regression testing; that is a plausible reason the infrastructure survives into release.
+
+**Follow-ups to identify the real gate:**
+
+1. Find the caller of `sub_102D1A50C` (`PlayDebugScreen` builder) — i.e. *who* constructs the screen. The entry-point's gating condition lives there.
+2. Look for a `is_staff`, `is_admin`, or `role`-style bit on `BEMetaProtocol.PublicProfile` or `Login.Response`.
+3. Look for main-menu button construction code that conditionally inserts a "DEBUG" item.

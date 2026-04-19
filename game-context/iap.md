@@ -95,9 +95,10 @@ Points of note:
 - `+[NSData dataWithContentsOfURL:]` used to fetch receipt only; product prices / descriptions come from `SKProduct` directly, localized.
 - Server-side offer catalogue is separate from StoreKit: see `https://client-s3.zeptodev.com/clientside.offers.be` (offer blob fetched at startup) and the shop WKWebView at `https://shop.bulletecho.game/`.
 
-## 5. EU external-purchase entitlement
+## 5. Promoted IAPs + unused external-purchase scaffolding
 
-Flag `readyForExternalPurchases` + `paymentQueue:shouldAddStorePayment:forProduct:` suggest that the app declares `com.apple.developer.storekit.external-purchase` (iOS 17.4+ EU distribution). When true, the delegate can divert specific product IDs to the external shop URL instead of StoreKit. Not exercised in normal flow but the plumbing is present.
+- `paymentQueue:shouldAddStorePayment:forProduct:` is the standard **Promoted In-App Purchase** delegate callback (StoreKit 1, iOS 11+). When a user taps a promoted IAP inside the App Store, the app gets to decide whether to queue the purchase. Not related to EU external-purchase; this is the long-standing API.
+- `readyForExternalPurchases` is a property name whose semantics could not be verified from static analysis alone — the app could use it for its own "are we ready to handle a deferred transaction" flag, or it could be scaffolding for Apple's `com.apple.developer.storekit.external-purchase` entitlement (iOS 17.4+ EU). Actual entitlement declaration lives in `embedded.mobileprovision` / the code-signature and was not inspected here. Treat as undetermined.
 
 ## 6. BEMetaProtocol integration
 

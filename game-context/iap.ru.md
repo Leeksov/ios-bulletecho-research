@@ -94,9 +94,10 @@ Properties: `delegate`, `products`, `productsRequest`, `refreshRequest`, `deferr
 - `+[NSData dataWithContentsOfURL:]` используется только для чтения чека; цены / описания приходят из `SKProduct` локализованно.
 - Серверный каталог офферов — отдельно от StoreKit: см. `https://client-s3.zeptodev.com/clientside.offers.be` (блоб оферов на старте) и WKWebView-шоп `https://shop.bulletecho.game/`.
 
-## 5. EU external-purchase
+## 5. Promoted IAP + неподтверждённая external-purchase-обвязка
 
-Флаг `readyForExternalPurchases` + `paymentQueue:shouldAddStorePayment:forProduct:` предполагают, что приложение декларирует entitlement `com.apple.developer.storekit.external-purchase` (iOS 17.4+ EU). При включении делегат может редиректнуть определённые product-id во внешний шоп. В обычном flow не срабатывает, но инфраструктура разведена.
+- `paymentQueue:shouldAddStorePayment:forProduct:` — стандартный **Promoted In-App Purchase** delegate-callback StoreKit 1 (iOS 11+). Когда юзер тапает промо-IAP внутри App Store, приложение решает, ставить ли покупку в очередь. К EU external-purchase отношения не имеет, это старое API.
+- `readyForExternalPurchases` — property, семантику которого по статике не проверить: приложение может использовать его для собственного "готов ли обработать deferred-транзакцию" флага, либо это обвязка под Apple-ный entitlement `com.apple.developer.storekit.external-purchase` (iOS 17.4+ EU). Реальная декларация entitlement'а живёт в `embedded.mobileprovision` / code-signature, здесь не проверял. Считаем undetermined.
 
 ## 6. Интеграция с BEMetaProtocol
 

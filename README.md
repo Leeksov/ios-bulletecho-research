@@ -21,7 +21,7 @@ All addresses are the image's preferred load address (ARM64).
 | &nbsp;&nbsp;↳ [game-context/server-comms](game-context/server-comms.md) | Meta (protobuf over HTTPS), match (GNS UDP), Vivox, WebViews, 33-state client startup machine |
 | &nbsp;&nbsp;↳ [game-context/save-storage](game-context/save-storage.md) | Local `ZF3::IPreferences` → NSUserDefaults; iCloud KV sync; **no save-file encryption**, no CRC |
 | &nbsp;&nbsp;↳ [game-context/iap](game-context/iap.md) | `ZFStoreKitWorker`: StoreKit 1, base64 receipt to server, `finishTransaction` after server grant |
-| &nbsp;&nbsp;↳ [game-context/dev-menu](game-context/dev-menu.md) | Full dev menu shipped in release (`PlayDebugScreen`/`MetaDebugScreen`/`DebugCharacterScreen`/`DebugOffersScreen`), HACK THE GAME button, JOIN PLAYTEST, gated by `feature_debug_switch` + server auth |
+| &nbsp;&nbsp;↳ [game-context/dev-menu](game-context/dev-menu.md) | Dev-menu C++ sources shipped in release (`PlayDebugScreen`, `MetaDebugScreen`, `DebugCharacterScreen`, `DebugOffersScreen`) with HACK THE GAME / JOIN PLAYTEST buttons; runtime entry-point gate **not identified** (earlier `feature_debug_switch` guess turned out to be a Pangle SDK property) |
 
 ## Key findings at a glance
 

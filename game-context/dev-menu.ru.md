@@ -48,9 +48,9 @@ Builder-функция in-match debug-панели (большая, `0x15d0` б�
 - `debug_offer_big_DebugCharacterScreen`, `debug_offer_mid_DebugCharacterScreen` — генерят "big" и "mid" оферы под выбранного героя.
 - `small_DebugOffersScreen_1`..`_4`, `debug_offer_big_DebugOffersScreen_`, `debug_offer_mid_DebugOffersScreen_`, `debug_offer_double_DebugOffersScreen_`, `debug_roulette_DebugOffersScreen` — прототипы экрана оферов под активным тестом.
 
-## 5. Гейт — `feature_debug_switch`
+## 5. Entry-point гейт — не найден
 
-Obj-C-проперти, включающая debug-поверхность:
+Runtime-гейт, который решает показывать ли DEBUG-entry в UI игры, **не идентифицирован**. Ранее я ошибочно указал Obj-C property `feature_debug_switch`:
 
 ```
 TB,N,V_feature_debug_switch          @ 0x104203e1d   (property-type encoding)
@@ -59,26 +59,35 @@ feature_debug_switch                 @ 0x10426982d   (selector)
 setFeature_debug_switch:             @ 0x1042cff70   (setter)
 ```
 
-В remote-конфигах стоит `feature_debug_switch: true|false` — флип включает entry-point'ы debug-меню в обычном UI. То есть клиент носит весь debug UI, а кто его видит — решает сервер.
+Было неверно. Runtime-проверка (через [tweak/](../tweak/README.ru.md)) показала, что property принадлежит Pangle-SDK-классам **`PAGFeatureCenter`** и **`PAGFeatureDurationModel`** — это внутренний debug-тоггл Pangle-рекламы, не гейт игры. Его флип не открывает `PlayDebugScreen` / `MetaDebugScreen`.
 
-Дополнительные флаги:
+Реальным гейтом правдоподобно может быть:
 
-- `play_debug_menu.show_all_level` — если true, `PlayDebugScreen` показывает полный список уровней; иначе — фильтр.
-- `debug_mode` / `debug_mode_enabled` / `debug_bot` / `debug_all_bots` / `debug_radiuses` / `debug_element` / `debug_bomb_mismatch` / `debug_tdm_mismatch` — гранулярные тогглы (в основном потребляются BE::BattleCore и UI-слоем).
-- `DEBUG_MENU` по `0x103db65f1` — вероятно, localization-ключ для entry "Debug Menu" в основной меню.
-- `DEBUG_PLAY` по `0x103c5f079` — protocol-enum для debug play-режима.
+- Hardcode'нутая проверка build-variant (debug vs. release), вшитая на этапе сборки — тогда в релизе runtime-флага нет, и меню может отсутствовать целиком, если только это не тот же executable, что и internal.
+- Staff-маркер в `secret_token` / профиле, возвращаемом `Login.Response` — клиент показывает меню только аккаунтам с серверной меткой.
+- Remote-config ключ, имя которого мы ещё не нашли.
 
-## 6. Серверная обвязка
+В пользу "staff-account" версии: каждая опасная RPC (`HackTheGame`, `JoinPlaytest`, `GetSecretToken`) лежит внутри `BEMetaProtocol.DebugRequest` — наличие `supportId` на `GetSecretToken` — характерная форма staff-auth-модели.
 
-Из [server-comms](server-comms.ru.md):
+Другие debug-related строки, которые **есть** в бинаре — назначение не подтверждено полностью:
 
-- `BEMetaProtocol.DebugRequest.Request.HackTheGame` — админская команда.
-- `BEMetaProtocol.DebugRequest.Request.JoinPlaytest` — playtest-очередь.
-- `BEMetaProtocol.DebugRequest.Request.GetSecretToken(supportId)` и `AnonDebugRequest.Request.GetSecretToken(supportId)` — саппорт-поток для получения `secret_token` юзера.
-- `BEMetaProtocol.DebugRequest.Response.SecretToken{secret_token, uuid}` — ответ.
-- Смежные строки: `debug_profile`, `DEBUG_PLAY`.
+- `play_debug_menu.show_all_level` — config-ключ; читается внутри `sub_102D1A50C` (builder `PlayDebugScreen`). Скорее всего фильтрует список уровней уже открытого меню. Само меню не открывает.
+- `debug_mode` / `debug_mode_enabled` / `debug_bot` / `debug_all_bots` / `debug_radiuses` / `debug_element` / `debug_bomb_mismatch` / `debug_tdm_mismatch` — гранулярные тогглы; callers не все разобраны.
+- `DEBUG_MENU` по `0x103db65f1` — строковый литерал, ссылок только из data-глобала `0x104809d88`; прямого code-xref не нашлось, поэтому скорее всего это localization-entry, а не runtime-label.
+- `DEBUG_PLAY` по `0x103c5f079` — внутри protobuf-descriptor-строки; скорее всего значение enum в debug-playmode схеме meta-протокола.
 
-Клиент всегда пакует protobuf-descriptor'ы для этих RPC — нужно для десериализации ответов — но **сервер решает**, кто может их вызвать. Обычный юзер со `HackTheGame` скорее всего получит reject.
+## 6. Серверные схемы (end-to-end связь не проверена)
+
+Из [server-comms](server-comms.ru.md), protobuf-дескрипторы `BEMetaProtocol` содержат такие debug-RPC шейпы:
+
+- `BEMetaProtocol.DebugRequest.Request.HackTheGame`
+- `BEMetaProtocol.DebugRequest.Request.JoinPlaytest`
+- `BEMetaProtocol.DebugRequest.Request.GetSecretToken(supportId)` и `AnonDebugRequest.Request.GetSecretToken(supportId)`
+- `BEMetaProtocol.DebugRequest.Response.SecretToken{secret_token, uuid}`
+
+Это точно часть схемы, которую клиент бандлит — достаточно для (де)сериализации. Связь между UI-кнопкой **HACK THE GAME** в `sub_102D1A50C` и RPC `DebugRequest.HackTheGame` на сервере — **inferred по именам**, не подтверждена перекрёстной ссылкой в декомпиляции. Callback кнопки (`ptr_nullsub_4930`) ведёт в thunk, который ещё не разбирал.
+
+В любом случае такие действия server-authed. Клиент безусловно может **попытаться** отправить RPC, но примет её сервер.
 
 ## 7. Прочие "debug"-крутилки
 
@@ -90,11 +99,16 @@ setFeature_debug_switch:             @ 0x1042cff70   (setter)
 - `debug_core_unit` — тест core-unit механики.
 - `debug_group`, `debug_price`, `debug_placement` — placement / A-B токены.
 
-## 8. Что это значит
+## 8. Выводы
 
-- Игра **шипит полноценное dev/QA меню** в релиз-билдах; это не артефакт, который забыли стрипнуть.
-- Доступ гейтится `feature_debug_switch` (remote-config) + серверной авторизацией. По безопасности:
-  - Если `feature_debug_switch` можно флипнуть на клиенте (NSUserDefaults / патч), меню откроется — но опасные действия (`HackTheGame`, `JoinPlaytest`, `GetSecretToken`) идут на сервер как обычные RPC и будут отвергнуты, если сервер не доверяет источнику.
-  - Уровень риска: **display/QA**-действия (level switcher, тестер персонажей, тестер оферов) достижимы локально без участия сервера. **State-mutating** действия требуют support-role-токена на сервере.
-- Путь `JoinPlaytest` особенно интересен: ставит игрока в приватную MM-очередь (`PLAYTEST_MATCH_TYPE`), где QA проводит внутренние матчи — если обычный игрок туда попадает, он сражается только с другими тестерами.
-- Строки `HACK THE GAME` и **медаль Hacker** (`MEDAL_HACKER_TITLE`, `menu/profile/medals.psd#hacker`) намекают, что QA специально прогоняет cheat-путь для регрессионного тестирования — ещё одна причина, почему инфраструктура остаётся в релизе.
+- Исходники (`PlayDebugScreen.cpp`, `MetaDebugScreen.*`, `DebugCharacterScreen.cpp`, `DebugOffersScreen.cpp`) и ассет `debug_menu.fla` **скомпилированы в прод-бинарь** — это не мусор. Декомпилированный `sub_102D1A50C` реально строит UI-панель с живыми кнопками.
+- **Entry-point гейт, который решает показывать ли DEBUG-entry в главном UI, не идентифицирован.** Ранее я назвал `feature_debug_switch`, но это Pangle-SDK property, не игра.
+- Server-authed debug RPC (`HackTheGame`, `JoinPlaytest`, `GetSecretToken`) — схемы в клиенте, принятие на сервере.
+- `JoinPlaytest` попадёт в приватную MM-очередь (`PLAYTEST_MATCH_TYPE`) **если** сервер согласится; открытие на клиенте без staff-статуса вероятно даст пустую очередь.
+- Строки `HACK THE GAME` и **медаль Hacker** (`MEDAL_HACKER_TITLE`, `menu/profile/medals.psd#hacker`) намекают, что QA прогоняет cheat-путь для регрессионного тестирования — правдоподобная причина, почему инфраструктура остаётся в релизе.
+
+**Что копать дальше, чтобы найти настоящий гейт:**
+
+1. Кто вызывает `sub_102D1A50C` (builder `PlayDebugScreen`) — там и живёт условие entry-point'а.
+2. Искать бит `is_staff`, `is_admin` или `role` на `BEMetaProtocol.PublicProfile` или `Login.Response`.
+3. Искать код конструкции главного меню, где условно инсертится DEBUG-entry.
