@@ -136,3 +136,14 @@ Observed by class prefix / bundled strings:
 | OpenSSL 3.x | Bundled for GNS / `libssl` |
 
 No Nakama / Playfab / Photon — ZeptoLab runs its own backend.
+
+## 12. Class & method inventory
+
+Complete enumeration of every runtime type and Obj-C method exported by the binary lives in [classes/](classes/):
+- 5 game-owned Obj-C classes (93 methods) — iOS platform glue
+- 722 distinct C++ types via `ctti::pretty_function`
+- ~600 `BE::BattleCore::*` symbols (components, services, events, enums, triggers)
+- 188 `OnComponentFieldSyncedImpl<...>` specializations — the authoritative list of server-replicated fields
+- 11 `ShootIntentValidationTest` predicates revealing server-side shot validation
+
+See [classes/README.md](classes/README.md) for the full breakdown.

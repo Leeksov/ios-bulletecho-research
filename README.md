@@ -22,6 +22,7 @@ All addresses are the image's preferred load address (ARM64).
 | &nbsp;&nbsp;↳ [game-context/save-storage](game-context/save-storage.md) | Local `ZF3::IPreferences` → NSUserDefaults; iCloud KV sync; **no save-file encryption**, no CRC |
 | &nbsp;&nbsp;↳ [game-context/iap](game-context/iap.md) | `ZFStoreKitWorker`: StoreKit 1, base64 receipt to server, `finishTransaction` after server grant |
 | &nbsp;&nbsp;↳ [game-context/dev-menu](game-context/dev-menu.md) | Dev-menu C++ sources shipped in release (`PlayDebugScreen`, `MetaDebugScreen`, `DebugCharacterScreen`, `DebugOffersScreen`) with HACK THE GAME / JOIN PLAYTEST buttons; runtime entry-point gate **not identified** (earlier `feature_debug_switch` guess turned out to be a Pangle SDK property) |
+| &nbsp;&nbsp;↳ [game-context/classes](game-context/classes/) | Full inventory: 5 ZF* Obj-C classes (93 methods) · 722 C++ types · ~600 `BE::BattleCore::*` symbols · 188 `OnComponentFieldSyncedImpl<...>` specializations · 11 server-side shot-validation predicates |
 
 ## Key findings at a glance
 

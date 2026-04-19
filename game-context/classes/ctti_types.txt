@@ -1,0 +1,722 @@
+BE::BattleBuilder
+BE::BattleCore::Ability
+BE::BattleCore::AbilityCaster
+BE::BattleCore::AbilityMethods
+BE::BattleCore::AbilitySetupMethods
+BE::BattleCore::AbilitySlot
+BE::BattleCore::Affect
+BE::BattleCore::AffectMethods
+BE::BattleCore::Affector
+BE::BattleCore::Announcement
+BE::BattleCore::Apt
+BE::BattleCore::AptMethods
+BE::BattleCore::AptSlot
+BE::BattleCore::Arc
+BE::BattleCore::ArcMethods
+BE::BattleCore::ArrowsHailDestinationSelector
+BE::BattleCore::AssignedEffect
+BE::BattleCore::AttachedRelocator
+BE::BattleCore::AudibleEvent
+BE::BattleCore::AudibleMeleeEvent
+BE::BattleCore::AudibleShootEvent
+BE::BattleCore::AudibleStepEvent
+BE::BattleCore::BarrierShieldedUnit
+BE::BattleCore::BattleArea
+BE::BattleCore::BattleStatistics
+BE::BattleCore::BlinkDestinationSelector
+BE::BattleCore::Blinking
+BE::BattleCore::BlueCircleGateway
+BE::BattleCore::BombDeminer
+BE::BattleCore::BombMethods
+BE::BattleCore::BombModeRoundStatistics
+BE::BattleCore::BombPlantZone
+BE::BattleCore::BombPlanter
+BE::BattleCore::BotMethods
+BE::BattleCore::BotProxyService
+BE::BattleCore::BotProxyServiceWithNavMeshVersion<ZF3::NavMeshVersion::VER_1_0>
+BE::BattleCore::BowMethods
+BE::BattleCore::Bullet
+BE::BattleCore::BulletObstacle
+BE::BattleCore::BulletStormMethods
+BE::BattleCore::BumpMethods
+BE::BattleCore::Burnable
+BE::BattleCore::Burning
+BE::BattleCore::Capsule
+BE::BattleCore::ChargesMethods
+BE::BattleCore::ClientConnection
+BE::BattleCore::ClueMethods
+BE::BattleCore::ClueObject
+BE::BattleCore::CollectableItem
+BE::BattleCore::CommunicationMethods
+BE::BattleCore::CompetitiveTeam
+BE::BattleCore::ConnectionMethods
+BE::BattleCore::ConnectionType
+BE::BattleCore::ContextHolder
+BE::BattleCore::ContinuousRelocator
+BE::BattleCore::ControllableMovable
+BE::BattleCore::CustomObject
+BE::BattleCore::DamageMethods
+BE::BattleCore::DashHit
+BE::BattleCore::DashMethods
+BE::BattleCore::DeathCircle
+BE::BattleCore::DeathCircleMethods
+BE::BattleCore::DeathmatchPlayer
+BE::BattleCore::DebuggedBot
+BE::BattleCore::DecoyMethods
+BE::BattleCore::DestinationSelectorMethods
+BE::BattleCore::Director
+BE::BattleCore::DirectorMethods
+BE::BattleCore::DisguiseObject
+BE::BattleCore::Disguiser
+BE::BattleCore::DissapearBlocking
+BE::BattleCore::Drone
+BE::BattleCore::DroneCommander
+BE::BattleCore::DroneField
+BE::BattleCore::DroneFieldAudibleEvent
+BE::BattleCore::DroneMethods
+BE::BattleCore::DroneModule
+BE::BattleCore::DroneModuleChainArc
+BE::BattleCore::DronePassiveModule
+BE::BattleCore::DronePassiveModuleMethods
+BE::BattleCore::DroneVirtualReviver
+BE::BattleCore::DummySuspicionZone
+BE::BattleCore::EffectMethods
+BE::BattleCore::EntityGhost
+BE::BattleCore::EntityManager
+BE::BattleCore::EnvironmentService
+BE::BattleCore::EscortTargetActivationZone
+BE::BattleCore::EscortTargetSpawnZone
+BE::BattleCore::Explosion
+BE::BattleCore::ExplosionMethods
+BE::BattleCore::ExternalAssistedMovement
+BE::BattleCore::ExtractionAnnouncement
+BE::BattleCore::ExtractionDirector
+BE::BattleCore::ExtractionEvacuationZone
+BE::BattleCore::ExtractionLog
+BE::BattleCore::ExtractionMarker
+BE::BattleCore::ExtractionMethods
+BE::BattleCore::ExtractionPlayer
+BE::BattleCore::ExtractionSample
+BE::BattleCore::ExtractionStatus
+BE::BattleCore::ExtractionSurvivor
+BE::BattleCore::FireGrass
+BE::BattleCore::FireMethods
+BE::BattleCore::FireMolotov
+BE::BattleCore::FireTrace
+BE::BattleCore::Geometry::Circle
+BE::BattleCore::Geometry::Point
+BE::BattleCore::Geometry::Rectangle
+BE::BattleCore::Geometry::TPolygon<float>
+BE::BattleCore::Geometry::TStarPolygon<float>
+BE::BattleCore::GeometryMethods
+BE::BattleCore::Grass
+BE::BattleCore::GrassMethods
+BE::BattleCore::GrassTrampler
+BE::BattleCore::GravityMethods
+BE::BattleCore::GravitySource
+BE::BattleCore::GravitySphere
+BE::BattleCore::HasCharges
+BE::BattleCore::HealthHeap
+BE::BattleCore::Hearer
+BE::BattleCore::HearingMethods
+BE::BattleCore::HeatmapMethods
+BE::BattleCore::HintMethods
+BE::BattleCore::HistoryRecordPlayerDied
+BE::BattleCore::HistoryRecordPlayerKnocked
+BE::BattleCore::HistoryRecordTeamAnnihilated
+BE::BattleCore::HistoryRecordTeamEliminated
+BE::BattleCore::HistoryRecordTeamkill
+BE::BattleCore::Hit
+BE::BattleCore::Hitable
+BE::BattleCore::Hook
+BE::BattleCore::HookAim
+BE::BattleCore::HookMethods
+BE::BattleCore::Impact
+BE::BattleCore::InfectionMethods
+BE::BattleCore::InfectionZone
+BE::BattleCore::InputIgnoredEvent
+BE::BattleCore::InputService
+BE::BattleCore::Interactive
+BE::BattleCore::Interactor
+BE::BattleCore::InteriorPhysicsService
+BE::BattleCore::InvalidPortalHint
+BE::BattleCore::ItemCollector
+BE::BattleCore::ItemMethods
+BE::BattleCore::Landmine
+BE::BattleCore::LandmineMethods
+BE::BattleCore::LevelMethods
+BE::BattleCore::LightningBall
+BE::BattleCore::LightningBallDestinationSelector
+BE::BattleCore::LightningBallMethods
+BE::BattleCore::LocomotiveTrainCar
+BE::BattleCore::LostBomb
+BE::BattleCore::MeleeFighter
+BE::BattleCore::MeleeMethods
+BE::BattleCore::MetricsService
+BE::BattleCore::MobilityMethods
+BE::BattleCore::MoleMethods
+BE::BattleCore::MoleTrail
+BE::BattleCore::MovableMethods
+BE::BattleCore::MovableShield
+BE::BattleCore::NavigationAreaTransformed
+BE::BattleCore::NetworkService
+BE::BattleCore::NewbieHintMarker
+BE::BattleCore::OnAbilityActivePhase
+BE::BattleCore::OnAptCanceled<BE::AptType::ExtractionRoundCollectSample>
+BE::BattleCore::OnAptCanceled<BE::AptType::ExtractionRoundDestroyNest>
+BE::BattleCore::OnAptCanceled<BE::AptType::ExtractionRoundEscortTarget>
+BE::BattleCore::OnAptCanceled<BE::AptType::ExtractionRoundEvacuation>
+BE::BattleCore::OnAptCanceled<BE::AptType::ExtractionRoundKillBoss>
+BE::BattleCore::OnAptCanceled<BE::AptType::ExtractionRoundZombie>
+BE::BattleCore::OnAptCanceled<BE::AptType::ReviveUnit>
+BE::BattleCore::OnAptCanceled<BE::AptType::Unknown>
+BE::BattleCore::OnAptCanceled<BE::AptType::Ward>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundCollectSample, BE::BattleCore::AptPhaseName::extractionActive>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundCollectSample, BE::BattleCore::AptPhaseName::extractionCompleted>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundCollectSample, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundCollectSample, BE::BattleCore::AptPhaseName::extractionTimeOver>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundDestroyNest, BE::BattleCore::AptPhaseName::extractionActive>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundDestroyNest, BE::BattleCore::AptPhaseName::extractionCompleted>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundDestroyNest, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundDestroyNest, BE::BattleCore::AptPhaseName::extractionTimeOver>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundEscortTarget, BE::BattleCore::AptPhaseName::extractionActive>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundEscortTarget, BE::BattleCore::AptPhaseName::extractionCompleted>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundEscortTarget, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundEscortTarget, BE::BattleCore::AptPhaseName::extractionTimeOver>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundEvacuation, BE::BattleCore::AptPhaseName::extractionActive>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundEvacuation, BE::BattleCore::AptPhaseName::extractionPreActive>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundEvacuation, BE::BattleCore::AptPhaseName::extractionPreparing>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundEvacuation, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundEvacuation, BE::BattleCore::AptPhaseName::extractionTimeOver>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundKillBoss, BE::BattleCore::AptPhaseName::extractionActive>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundKillBoss, BE::BattleCore::AptPhaseName::extractionCompleted>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundKillBoss, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundKillBoss, BE::BattleCore::AptPhaseName::extractionTimeOver>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundZombie, BE::BattleCore::AptPhaseName::extractionActive>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundZombie, BE::BattleCore::AptPhaseName::extractionCompleted>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionRoundZombie, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionZombieSpawn, BE::BattleCore::AptPhaseName::extractionActive>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ExtractionZombieSpawn, BE::BattleCore::AptPhaseName::extractionPreparing>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::HolyBomb, BE::BattleCore::AptPhaseName::countdown>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::MedicalStation, BE::BattleCore::AptPhaseName::active>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ReviveStation, BE::BattleCore::AptPhaseName::active>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::ReviveUnit, BE::BattleCore::AptPhaseName::reviving>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::Shadow, BE::BattleCore::AptPhaseName::active>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::Unknown, BE::BattleCore::AptPhaseName::installed>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::Unknown, BE::BattleCore::AptPhaseName::installing>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::Unknown, BE::BattleCore::AptPhaseName::returning>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::Unknown, BE::BattleCore::AptPhaseName::selectInstallPlace>
+BE::BattleCore::OnAptPhaseEnter<BE::AptType::Ward, BE::BattleCore::AptPhaseName::active>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::ExtractionRoundCollectSample, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::ExtractionRoundDestroyNest, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::ExtractionRoundEscortTarget, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::ExtractionRoundEvacuation, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::ExtractionRoundKillBoss, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::ExtractionRoundZombie, BE::BattleCore::AptPhaseName::extractionStarting>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::ExtractionZombieSpawn, BE::BattleCore::AptPhaseName::extractionActive>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::HolyBomb, BE::BattleCore::AptPhaseName::countdown>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::MedicalStation, BE::BattleCore::AptPhaseName::active>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::ReviveStation, BE::BattleCore::AptPhaseName::active>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::ReviveUnit, BE::BattleCore::AptPhaseName::reviving>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::Shadow, BE::BattleCore::AptPhaseName::active>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::Unknown, BE::BattleCore::AptPhaseName::selectInstallPlace>
+BE::BattleCore::OnAptPhaseExit<BE::AptType::Ward, BE::BattleCore::AptPhaseName::active>
+BE::BattleCore::OnBombDefused
+BE::BattleCore::OnBombExplosion
+BE::BattleCore::OnBombPlantingStarted
+BE::BattleCore::OnClientAuthorized
+BE::BattleCore::OnClientConnected
+BE::BattleCore::OnClientDisconnected
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Ability, BE::BattleCore::DescreteTimeline<BE::BattleCore::AbilityActivePhase, void, 400>, &BE::BattleCore::Ability::phaseState>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AbilityCaster, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::AbilityCaster::continueEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AbilityCaster, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::AbilityCaster::startEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AbilityCaster, BE::BattleCore::Timestamped<std::array<jet::Entity, 2>, void>, &BE::BattleCore::AbilityCaster::slots>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AbilitySlot, BE::BattleCore::DescreteTimeline<BE::BattleCore::AbilityChargeState, void, 400>, &BE::BattleCore::AbilitySlot::chargeState>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AbilitySlot, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::AbilitySlot::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AbilitySlot, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::AbilitySlot::cooldownStartAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AbilitySlot, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::AbilitySlot::chargedAbility>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Apt, BE::BattleCore::Timestamped<BE::BattleCore::Apt::ActivePhase, void>, &BE::BattleCore::Apt::activePhase>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AptSlot, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::AptSlot::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AptSlot, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::AptSlot::chargedApt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Arc, BE::BattleCore::Timestamped<unsigned char, void>, &BE::BattleCore::Arc::depth>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ArrowsHailDestinationSelector, BE::BattleCore::DescreteTimeline<int, void>, &BE::BattleCore::ArrowsHailDestinationSelector::arrowsFallTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ArrowsHailDestinationSelector, BE::BattleCore::DescreteTimeline<int, void>, &BE::BattleCore::ArrowsHailDestinationSelector::tensionEndTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AudibleEvent, BE::BattleCore::Timestamped<float, void>, &BE::BattleCore::AudibleEvent::maxRadius>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AudibleEvent, BE::BattleCore::Timestamped<float, void>, &BE::BattleCore::AudibleEvent::maxVelocity>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AudibleMeleeEvent, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::AudibleMeleeEvent::attackTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AudibleShootEvent, BE::BattleCore::Timestamped<BE::ShotType, void>, &BE::BattleCore::AudibleShootEvent::shotType>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AudibleShootEvent, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::AudibleShootEvent::hasSilencer>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AudibleShootEvent, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::AudibleShootEvent::shotTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::AudibleStepEvent, BE::BattleCore::Timestamped<BE::LandCoatingType, void>, &BE::BattleCore::AudibleStepEvent::landCoatingType>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BattleStatistics, BE::BattleCore::Timestamped<std::map<unsigned char, int>, void>, &BE::BattleCore::BattleStatistics::aliveRecord>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombDeminer, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::BombDeminer::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombDeminer, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::BombDeminer::demineStartTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombDeminer, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::BombDeminer::bomb>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombPlantZone, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::BombPlantZone::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombPlanter, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::BombPlanter::pickEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombPlanter, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::BombPlanter::plantEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombPlanter, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::BombPlanter::pickStartTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombPlanter, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::BombPlanter::plantDuration>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombPlanter, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::BombPlanter::plantStartTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombPlanter, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::BombPlanter::bomb>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombPlanter, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::BombPlanter::pickingBomb>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BombPlanter, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::BombPlanter::plantZone>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::BulletObstacle, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::BulletObstacle::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Burnable, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Burnable::burningStartTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Capsule, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Capsule::openedAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::CollectableItem, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::CollectableItem::collected>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::CompetitiveTeam, BE::BattleCore::Timestamped<std::optional<BE::BattleCore::StandingPlace>, void>, &BE::BattleCore::CompetitiveTeam::standingPlace>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ControllableMovable, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::ControllableMovable::movementControlEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ControllableMovable, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::ControllableMovable::rotatingControlEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DeathmatchPlayer, BE::BattleCore::Timestamped<std::variant<std::monostate, BE::BattleCore::DeathmatchPlayer::DeathcamPhase, BE::BattleCore::DeathmatchPlayer::DropscreenPhase, BE::BattleCore::DeathmatchPlayer::OutOfRespawnsPhase>, void>, &BE::BattleCore::DeathmatchPlayer::phase>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DeathmatchPlayer, BE::BattleCore::Timestamped<std::vector<BE::UnitType>, void>, &BE::BattleCore::DeathmatchPlayer::usedCharacters>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DeathmatchPlayer, BE::BattleCore::Timestamped<unsigned char, void>, &BE::BattleCore::DeathmatchPlayer::respawnsUsed>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::DebuggedBot::debugEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::DebuggedBot::enemyAudible>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::DebuggedBot::enemyShootable>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::DebuggedBot::enemyVisible>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<float, void>, &BE::BattleCore::DebuggedBot::cooldownGoalUpdate>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<float, void>, &BE::BattleCore::DebuggedBot::desirabilityThreshold>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<float, void>, &BE::BattleCore::DebuggedBot::nextGoalUpdate>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<float, void>, &BE::BattleCore::DebuggedBot::readyForCombatScore>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<glm::tvec2<float, glm::highp>, void>, &BE::BattleCore::DebuggedBot::enemyLastPosition>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::DebuggedBot::targetEnemy>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<std::string, void>, &BE::BattleCore::DebuggedBot::currentGoalName>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<std::vector<glm::tvec2<float, glm::highp>>, void>, &BE::BattleCore::DebuggedBot::path>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<std::vector<std::pair<float, std::string>>, void>, &BE::BattleCore::DebuggedBot::goalsWithWeights>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DebuggedBot, BE::BattleCore::Timestamped<std::vector<std::pair<std::string, bool>>, void>, &BE::BattleCore::DebuggedBot::goalsStatus>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Director, BE::BattleCore::Timestamped<BE::BattleCore::BattlePhase, void>, &BE::BattleCore::Director::phase>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Director, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Director::fightStart>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Disguiser, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Disguiser::disguised>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Disguiser, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Disguiser::willDisguiseAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Disguiser, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::Disguiser::object>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Drone, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Drone::alive>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DroneCommander, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::DroneCommander::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DroneCommander, BE::BattleCore::Timestamped<std::optional<BE::BattleCore::DroneCommander::RestoreState>, void>, &BE::BattleCore::DroneCommander::restoreState>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DroneField, BE::BattleCore::Timestamped<std::variant<std::monostate, BE::BattleCore::DroneField::ExplosionFieldRevealed>, void>, &BE::BattleCore::DroneField::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DroneFieldAudibleEvent, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::DroneFieldAudibleEvent::droneIdle>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DroneModule, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::DroneModule::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::DronePassiveModule, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::DronePassiveModule::activatedAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::EscortTargetSpawnZone, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::EscortTargetSpawnZone::isActive>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExternalAssistedMovement, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::ExternalAssistedMovement::enableAutoRun>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionDirector, BE::BattleCore::Timestamped<unsigned char, void>, &BE::BattleCore::ExtractionDirector::roundIndex>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionEvacuationZone, BE::BattleCore::Timestamped<BE::BattleCore::ExtractionEvacuationZoneState, void>, &BE::BattleCore::ExtractionEvacuationZone::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionPlayer, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::ExtractionPlayer::evacuatedAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionPlayer, BE::BattleCore::Timestamped<std::optional<unsigned char>, void>, &BE::BattleCore::ExtractionPlayer::lastCompletedRoundIdx>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionPlayer, BE::BattleCore::Timestamped<std::optional<unsigned char>, void>, &BE::BattleCore::ExtractionPlayer::lastObjectiveCompletedAtRoundIdx>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionStatus, BE::BattleCore::Timestamped<BE::BattleCore::ExtractionObjectiveStatusType, void>, &BE::BattleCore::ExtractionStatus::type>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionStatus, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::ExtractionStatus::endedAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionStatus, BE::BattleCore::Timestamped<unsigned char, void>, &BE::BattleCore::ExtractionStatus::leftTargetCount>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionStatus, BE::BattleCore::Timestamped<unsigned char, void>, &BE::BattleCore::ExtractionStatus::roundNumber>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionStatus, BE::BattleCore::Timestamped<unsigned char, void>, &BE::BattleCore::ExtractionStatus::totalTargetCount>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionSurvivor, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::ExtractionSurvivor::evacuationStartTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ExtractionSurvivor, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::ExtractionSurvivor::evacuationZone>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::FireTrace, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::FireTrace::forcedAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Grass, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Grass::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::GrassTrampler, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::GrassTrampler::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::GrassTrampler, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::GrassTrampler::hidedByGrass>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::GrassTrampler, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::GrassTrampler::isOnGrass>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::HasCharges, BE::BattleCore::DescreteTimeline<BE::BattleCore::HasCharges::State, void, 400>, &BE::BattleCore::HasCharges::chargeState>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::HealthHeap, BE::BattleCore::Timestamped<float, void>, &BE::BattleCore::HealthHeap::appliedMaxHpFactor>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Hearer, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Hearer::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Hitable, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::Hitable::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Hitable, BE::BattleCore::Timestamped<glm::tvec2<float, glm::highp>, void>, &BE::BattleCore::Hitable::lastHitDirection>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Hook, BE::BattleCore::Timestamped<BE::BattleCore::HookState, void>, &BE::BattleCore::Hook::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Interactive, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Interactive::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Interactor, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Interactor::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Interactor, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Interactor::interactionStartedTimestamp>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Interactor, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::Interactor::targetInteractive>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ItemCollector, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::ItemCollector::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ItemCollector, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::ItemCollector::collectStartedTimestamp>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ItemCollector, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::ItemCollector::targetItem>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Landmine, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Landmine::isActivated>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Landmine, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Landmine::isArmed>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Landmine, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Landmine::isDetected>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Landmine, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Landmine::isNeutralized>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::LocomotiveTrainCar, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::LocomotiveTrainCar::lastHornActivationTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::MeleeFighter, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::MeleeFighter::attackStartTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::MoleTrail, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::MoleTrail::isInsideEnvironment>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::MoleTrail, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::MoleTrail::isInsideGrass>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::OverheatWeapon, BE::BattleCore::Timestamped<BE::OverheatWeaponState, void>, &BE::BattleCore::OverheatWeapon::weaponState>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::OverheatWeapon, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::OverheatWeapon::coolingEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::OverheatWeapon, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::OverheatWeapon::manualCoolingStartTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::OverheatWeapon, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::OverheatWeapon::overheatThresholdTemperature>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::OverheatWeapon, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::OverheatWeapon::temperature>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PhysicalObstacle, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::PhysicalObstacle::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PhysicalSensor, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::PhysicalSensor::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PhysicalSimulated, BE::BattleCore::DescreteTimeline<BE::BattleCore::PhysicalSimulatedCategory, void>, &BE::BattleCore::PhysicalSimulated::simulationCategory>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PhysicalSimulated, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::PhysicalSimulated::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Player, BE::BattleCore::Timestamped<BE::BattleCore::PlayerState, void>, &BE::BattleCore::Player::playerState>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Player, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::Player::curControlledUnit>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Player, BE::BattleCore::Timestamped<unsigned char, void>, &BE::BattleCore::Player::curTeamId>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PlayerStatistics, BE::BattleCore::Timestamped<unsigned short, void>, &BE::BattleCore::PlayerStatistics::deathCount>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PlayerStatistics, BE::BattleCore::Timestamped<unsigned short, void>, &BE::BattleCore::PlayerStatistics::killCount>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PlayerStatistics, BE::BattleCore::Timestamped<unsigned short, void>, &BE::BattleCore::PlayerStatistics::knockdownedCount>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PlayerStatistics, BE::BattleCore::Timestamped<unsigned short, void>, &BE::BattleCore::PlayerStatistics::reviveCount>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PlayerStatistics, BE::BattleCore::Timestamped<unsigned short, void>, &BE::BattleCore::PlayerStatistics::zombiesKilled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Portal, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::Portal::connectedEntity>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PortalAbility, BE::BattleCore::DescreteTimeline<bool, void, 400>, &BE::BattleCore::PortalAbility::launchingRocket>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PortalSpear, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::PortalSpear::portalEntity>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Projectile, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Projectile::activated>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PublicUnit, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::PublicUnit::unitExists>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::PublicUnit, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::PublicUnit::killerUnitEntity>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Railway, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Railway::stopPoint>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Resurrected, BE::BattleCore::Timestamped<BE::BattleCore::ResurrectedState, void>, &BE::BattleCore::Resurrected::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Resurrector, BE::BattleCore::Timestamped<BE::BattleCore::ResurrectorState, void>, &BE::BattleCore::Resurrector::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Resurrector, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Resurrector::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Resurrector, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Resurrector::duration>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Resurrector, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Resurrector::startedAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Resurrector, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::Resurrector::target>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::RevivableKnockdowned, BE::BattleCore::Timestamped<BE::BattleCore::RevivableKnockdowned::State, void>, &BE::BattleCore::RevivableKnockdowned::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::RevivableKnockdowned, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::RevivableKnockdowned::knockdowned>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::RevivableKnockdowned, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::RevivableKnockdowned::revivable>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::RevivableKnockdowned, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::RevivableKnockdowned::reviveDuration>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Reviver, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Reviver::permanentlyEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Reviver, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Reviver::temporaryEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Reviver, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Reviver::reviveDuration>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Reviver, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Reviver::reviveStartedTimestamp>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Reviver, BE::BattleCore::Timestamped<jet::Entity, void>, &BE::BattleCore::Reviver::targetRevivable>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::SandboxWeaponAttachments, BE::BattleCore::Timestamped<std::map<std::string, jet::Entity>, void>, &BE::BattleCore::SandboxWeaponAttachments::attachments>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ServerErrors, BE::BattleCore::Timestamped<std::multimap<int, BE::ErrorMeta>, void>, &BE::BattleCore::ServerErrors::errors>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ShieldWall, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::ShieldWall::interferenceStartTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Shooter, BE::BattleCore::DescreteTimeline<BE::BattleCore::GatheredStatus, void>, &BE::BattleCore::Shooter::shootThroughGeometry>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Shooter, BE::BattleCore::DescreteTimeline<BE::BattleCore::GatheredStatus, void>, &BE::BattleCore::Shooter::shootWithoutTargetsOnSight>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Shooter, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::Shooter::reloadingEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Shooter, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::Shooter::shootingEnabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Shooter, BE::BattleCore::DescreteTimeline<int, void, 400>, &BE::BattleCore::Shooter::lastShotTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Shooter, BE::BattleCore::DescreteTimeline<jet::Entity, void>, &BE::BattleCore::Shooter::activeWeapon>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Statable, BE::BattleCore::DescreteTimeline<BE::BattleCore::StatsKit, void>, &BE::BattleCore::Statable::stats>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::StatsChangable, BE::BattleCore::DescreteTimeline<BE::BattleCore::StatsKit, void>, &BE::BattleCore::StatsChangable::mergedStatsChanges>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Summon, BE::BattleCore::Timestamped<BE::BattleCore::SummonState, void>, &BE::BattleCore::Summon::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::TensionableWeapon, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::TensionableWeapon::tensionBeginTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::TensionableWeapon, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::TensionableWeapon::tensionEndTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ThrowingShield, BE::BattleCore::Timestamped<BE::BattleCore::ThrowingShieldState, void>, &BE::BattleCore::ThrowingShield::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::TriggerAttack, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::TriggerAttack::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Turret, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::Turret::alive>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::TutorialDirector, BE::BattleCore::Timestamped<BE::BattleCore::TutorialStepForceRule, void>, &BE::BattleCore::TutorialDirector::forceRule>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::TutorialDirector, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::TutorialDirector::tutorialStepProgress>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Unit, BE::BattleCore::Timestamped<glm::tvec2<float, glm::highp>, void>, &BE::BattleCore::Unit::knockdownDirection>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Unit, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::Unit::knockdownTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::UnitTombstone, BE::BattleCore::Timestamped<BE::BattleCore::UnitTombstoneState, void>, &BE::BattleCore::UnitTombstone::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Visible, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::Visible::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Visible, BE::BattleCore::DescreteTimeline<std::map<BE::BattleCore::VisionObstacleGroup, BE::BattleCore::GatheredStatus>, void>, &BE::BattleCore::Visible::visibleThoughObstacleGroups>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Visible, BE::BattleCore::DescreteTimeline<std::map<unsigned char, std::unordered_multiset<BE::VisionRevealMode>>, void>, &BE::BattleCore::Visible::revealPower>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Visible, BE::BattleCore::DescreteTimeline<std::unordered_multiset<BE::VisionHideMode>, void>, &BE::BattleCore::Visible::hidePower>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::VisibleFollower, BE::BattleCore::Timestamped<std::optional<jet::Entity>, void>, &BE::BattleCore::VisibleFollower::followEntity>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::VisibleGeometry, BE::BattleCore::Timestamped<float, void>, &BE::BattleCore::VisibleGeometry::radius>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Visioner, BE::BattleCore::DescreteTimeline<BE::BattleCore::GatheredStatus, void>, &BE::BattleCore::Visioner::lookThroughGeometry>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Visioner, BE::BattleCore::DescreteTimeline<bool, void>, &BE::BattleCore::Visioner::enabled>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Visioner, BE::BattleCore::Timestamped<BCryptFloat<float, int>, void>, &BE::BattleCore::Visioner::innerRadius>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Weapon, BE::BattleCore::DescreteTimeline<std::set<BE::BoostName>, void>, &BE::BattleCore::Weapon::boosts>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::Weapon, BE::BattleCore::DescreteTimeline<unsigned short, void, 400>, &BE::BattleCore::Weapon::shotsInMagazine>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::WeaponWithStock, BE::BattleCore::DescreteTimeline<int, void, 400>, &BE::BattleCore::WeaponWithStock::reloadStartTime>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::WeaponWithStock, BE::BattleCore::DescreteTimeline<unsigned short, void, 400>, &BE::BattleCore::WeaponWithStock::shotsInStock>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ZombieDirector, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::ZombieDirector::delayCooldownStartAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ZombieDirector, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::ZombieDirector::preparationCooldownStartAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ZombieDirector, BE::BattleCore::Timestamped<int, void>, &BE::BattleCore::ZombieDirector::startCooldownStartAt>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ZombieNest, BE::BattleCore::Timestamped<BE::BattleCore::ZombieNestState, void>, &BE::BattleCore::ZombieNest::state>
+BE::BattleCore::OnComponentFieldSyncedImpl<BE::BattleCore::ZombieSpawnZone, BE::BattleCore::Timestamped<bool, void>, &BE::BattleCore::ZombieSpawnZone::active>
+BE::BattleCore::OnContactChanged
+BE::BattleCore::OnCreateBotRequest
+BE::BattleCore::OnCreated<>
+BE::BattleCore::OnCreated<BE::BattleCore::AbilitySlot>
+BE::BattleCore::OnCreated<BE::BattleCore::Announcement>
+BE::BattleCore::OnCreated<BE::BattleCore::AssignedEffect>
+BE::BattleCore::OnCreated<BE::BattleCore::AudibleEvent>
+BE::BattleCore::OnCreated<BE::BattleCore::BombModeRoundStatistics>
+BE::BattleCore::OnCreated<BE::BattleCore::Bullet>
+BE::BattleCore::OnCreated<BE::BattleCore::Capsule>
+BE::BattleCore::OnCreated<BE::BattleCore::ClueObject>
+BE::BattleCore::OnCreated<BE::BattleCore::CollectableItem>
+BE::BattleCore::OnCreated<BE::BattleCore::CustomObject>
+BE::BattleCore::OnCreated<BE::BattleCore::DashHit>
+BE::BattleCore::OnCreated<BE::BattleCore::DeathCircle>
+BE::BattleCore::OnCreated<BE::BattleCore::Director>
+BE::BattleCore::OnCreated<BE::BattleCore::Drone>
+BE::BattleCore::OnCreated<BE::BattleCore::DroneField>
+BE::BattleCore::OnCreated<BE::BattleCore::DroneModule>
+BE::BattleCore::OnCreated<BE::BattleCore::Explosion>
+BE::BattleCore::OnCreated<BE::BattleCore::ExtractionAnnouncement>
+BE::BattleCore::OnCreated<BE::BattleCore::ExtractionEvacuationZone>
+BE::BattleCore::OnCreated<BE::BattleCore::ExtractionLog>
+BE::BattleCore::OnCreated<BE::BattleCore::FireMolotov>
+BE::BattleCore::OnCreated<BE::BattleCore::GravitySource>
+BE::BattleCore::OnCreated<BE::BattleCore::GravitySphere>
+BE::BattleCore::OnCreated<BE::BattleCore::HistoryRecordPlayerDied>
+BE::BattleCore::OnCreated<BE::BattleCore::HistoryRecordPlayerKnocked>
+BE::BattleCore::OnCreated<BE::BattleCore::HistoryRecordTeamAnnihilated>
+BE::BattleCore::OnCreated<BE::BattleCore::HistoryRecordTeamEliminated>
+BE::BattleCore::OnCreated<BE::BattleCore::HistoryRecordTeamkill>
+BE::BattleCore::OnCreated<BE::BattleCore::Hit>
+BE::BattleCore::OnCreated<BE::BattleCore::HookAim>
+BE::BattleCore::OnCreated<BE::BattleCore::Impact>
+BE::BattleCore::OnCreated<BE::BattleCore::InfectionZone>
+BE::BattleCore::OnCreated<BE::BattleCore::InvalidPortalHint>
+BE::BattleCore::OnCreated<BE::BattleCore::Landmine>
+BE::BattleCore::OnCreated<BE::BattleCore::LightningBall>
+BE::BattleCore::OnCreated<BE::BattleCore::LostBomb>
+BE::BattleCore::OnCreated<BE::BattleCore::MovableShield>
+BE::BattleCore::OnCreated<BE::BattleCore::OnHighlightedEventComponent>
+BE::BattleCore::OnCreated<BE::BattleCore::OnOverheatMaxEventComponent>
+BE::BattleCore::OnCreated<BE::BattleCore::OnReloadedEventComponent>
+BE::BattleCore::OnCreated<BE::BattleCore::OnReviveInterruptedEventComponent>
+BE::BattleCore::OnCreated<BE::BattleCore::OnRevivedEventComponent>
+BE::BattleCore::OnCreated<BE::BattleCore::OwnedBomb>
+BE::BattleCore::OnCreated<BE::BattleCore::PlantedBomb>
+BE::BattleCore::OnCreated<BE::BattleCore::Player>
+BE::BattleCore::OnCreated<BE::BattleCore::Portal>
+BE::BattleCore::OnCreated<BE::BattleCore::PortalLink>
+BE::BattleCore::OnCreated<BE::BattleCore::PortalSpear>
+BE::BattleCore::OnCreated<BE::BattleCore::Projectile>
+BE::BattleCore::OnCreated<BE::BattleCore::PublicPlantedBomb>
+BE::BattleCore::OnCreated<BE::BattleCore::RespawnVisualizer>
+BE::BattleCore::OnCreated<BE::BattleCore::RevealZone>
+BE::BattleCore::OnCreated<BE::BattleCore::Shoot>
+BE::BattleCore::OnCreated<BE::BattleCore::SpeechBubbleMarker>
+BE::BattleCore::OnCreated<BE::BattleCore::Spray>
+BE::BattleCore::OnCreated<BE::BattleCore::StatsChange>
+BE::BattleCore::OnCreated<BE::BattleCore::SyncedEvent<BE::BattleCore::OnBombDefused>>
+BE::BattleCore::OnCreated<BE::BattleCore::SyncedEvent<BE::BattleCore::OnBombExplosion>>
+BE::BattleCore::OnCreated<BE::BattleCore::Trigger>
+BE::BattleCore::OnCreated<BE::BattleCore::Turret>
+BE::BattleCore::OnCreated<BE::BattleCore::TutorialObjectMarker>
+BE::BattleCore::OnCreated<BE::BattleCore::Unit>
+BE::BattleCore::OnCreated<BE::BattleCore::UnitTombstone>
+BE::BattleCore::OnCreated<BE::BattleCore::ZombieNest>
+BE::BattleCore::OnDestroyed<>
+BE::BattleCore::OnDestroyed<BE::BattleCore::Ability>
+BE::BattleCore::OnDestroyed<BE::BattleCore::AbilitySlot>
+BE::BattleCore::OnDestroyed<BE::BattleCore::AptSlot>
+BE::BattleCore::OnDestroyed<BE::BattleCore::AssignedEffect>
+BE::BattleCore::OnDestroyed<BE::BattleCore::BlinkDestinationSelector>
+BE::BattleCore::OnDestroyed<BE::BattleCore::CollectableItem>
+BE::BattleCore::OnDestroyed<BE::BattleCore::Drone>
+BE::BattleCore::OnDestroyed<BE::BattleCore::DroneField>
+BE::BattleCore::OnDestroyed<BE::BattleCore::ExtractionMarker>
+BE::BattleCore::OnDestroyed<BE::BattleCore::GravitySource>
+BE::BattleCore::OnDestroyed<BE::BattleCore::MovableShield>
+BE::BattleCore::OnDestroyed<BE::BattleCore::NewbieHintMarker>
+BE::BattleCore::OnDestroyed<BE::BattleCore::PlantedBomb>
+BE::BattleCore::OnDestroyed<BE::BattleCore::PortalLink>
+BE::BattleCore::OnDestroyed<BE::BattleCore::PortalSpear>
+BE::BattleCore::OnDestroyed<BE::BattleCore::Projectile>
+BE::BattleCore::OnDestroyed<BE::BattleCore::PublicPlantedBomb>
+BE::BattleCore::OnDestroyed<BE::BattleCore::TutorialObjectMarker>
+BE::BattleCore::OnDestroyed<BE::BattleCore::Unit>
+BE::BattleCore::OnEnemyShieldHit
+BE::BattleCore::OnGravityZoneEnter
+BE::BattleCore::OnHPExpired
+BE::BattleCore::OnHighlightedEventComponent
+BE::BattleCore::OnHit
+BE::BattleCore::OnOverheatMaxEventComponent
+BE::BattleCore::OnPlayerShouldBeDisconnected
+BE::BattleCore::OnPortalUse
+BE::BattleCore::OnPresynced<BE::BattleCore::Unit>
+BE::BattleCore::OnPresynced<BE::BattleCore::VFXed>
+BE::BattleCore::OnRegisterPlayerRequest
+BE::BattleCore::OnRegisterSpectatorRequest
+BE::BattleCore::OnReloadedEventComponent
+BE::BattleCore::OnResurrectedEventComponent
+BE::BattleCore::OnResurrectionInterruptedEventComponent
+BE::BattleCore::OnReviveInterruptedEventComponent
+BE::BattleCore::OnReviveMissed
+BE::BattleCore::OnRevived
+BE::BattleCore::OnRevivedEventComponent
+BE::BattleCore::OnSandboxCommand
+BE::BattleCore::OnStatsRecalculated
+BE::BattleCore::OnUnhooked
+BE::BattleCore::OnUnitLostControl
+BE::BattleCore::OnViewCreated
+BE::BattleCore::OnViewCreatedSpec<BE::BattleCore::CollectableItem>
+BE::BattleCore::OnViewCreatedSpec<BE::LandmineView>
+BE::BattleCore::OnVisibleByGroupChanged
+BE::BattleCore::OnWeaponReloadStarted
+BE::BattleCore::OverheatWeapon
+BE::BattleCore::OwnedBomb
+BE::BattleCore::PersonalType<BE::BattleCore::MatchMethods, jet::Queue>
+BE::BattleCore::PhysicalObstacle
+BE::BattleCore::PhysicalSensor
+BE::BattleCore::PhysicalSimulated
+BE::BattleCore::PhysicsService
+BE::BattleCore::PiñataMethods
+BE::BattleCore::PlantedBomb
+BE::BattleCore::PlantedBombZone
+BE::BattleCore::Player
+BE::BattleCore::PlayerAuthData
+BE::BattleCore::PlayerDef
+BE::BattleCore::PlayerMethods
+BE::BattleCore::PlayerStatistics
+BE::BattleCore::PoisonMethods
+BE::BattleCore::Portal
+BE::BattleCore::PortalAbility
+BE::BattleCore::PortalAbilityMethods
+BE::BattleCore::PortalLink
+BE::BattleCore::PortalMethods
+BE::BattleCore::PortalSpear
+BE::BattleCore::PrecalculatedVisibilityMethods
+BE::BattleCore::PresenterMethods
+BE::BattleCore::Projectile
+BE::BattleCore::ProjectileMethods
+BE::BattleCore::PrototypeMethods
+BE::BattleCore::PublicPlantedBomb
+BE::BattleCore::PublicUnit
+BE::BattleCore::Railway
+BE::BattleCore::Resurrected
+BE::BattleCore::ResurrectionMethods
+BE::BattleCore::Resurrector
+BE::BattleCore::RevealMethods
+BE::BattleCore::RevealZone
+BE::BattleCore::RevivableKnockdowned
+BE::BattleCore::ReviveMethods
+BE::BattleCore::Reviver
+BE::BattleCore::SandboxMethods
+BE::BattleCore::SandboxWeaponAttachments
+BE::BattleCore::ServerErrors
+BE::BattleCore::ShieldMethods
+BE::BattleCore::ShieldWall
+BE::BattleCore::Shoot
+BE::BattleCore::ShootIntentCheckService
+BE::BattleCore::ShootMethods
+BE::BattleCore::Shooter
+BE::BattleCore::SoundMethods
+BE::BattleCore::SpeechBubbleMarker
+BE::BattleCore::Spray
+BE::BattleCore::SprayMethods
+BE::BattleCore::StandingIsDetermined
+BE::BattleCore::Statable
+BE::BattleCore::StateMethods
+BE::BattleCore::StatsChangable
+BE::BattleCore::StatsChange
+BE::BattleCore::StatsMethods
+BE::BattleCore::Summon
+BE::BattleCore::SummonerMethods
+BE::BattleCore::SyncGroupOwnerChanged
+BE::BattleCore::SyncedEvent<BE::BattleCore::OnBombDefused>
+BE::BattleCore::SyncedEvent<BE::BattleCore::OnBombExplosion>
+BE::BattleCore::TalentMethods
+BE::BattleCore::TargetDriver
+BE::BattleCore::Team
+BE::BattleCore::TeamMethods
+BE::BattleCore::TensionableWeapon
+BE::BattleCore::ThrowingShield
+BE::BattleCore::ThrowingShieldMethods
+BE::BattleCore::ToxinPuddle
+BE::BattleCore::TrainCar
+BE::BattleCore::TrainMethods
+BE::BattleCore::Trigger
+BE::BattleCore::TriggerAbilityPhase
+BE::BattleCore::TriggerAnyDamageHit
+BE::BattleCore::TriggerArcHit
+BE::BattleCore::TriggerArea
+BE::BattleCore::TriggerAttack
+BE::BattleCore::TriggerBattle
+BE::BattleCore::TriggerBurning
+BE::BattleCore::TriggerCondition
+BE::BattleCore::TriggerContactorArea
+BE::BattleCore::TriggerCooldown
+BE::BattleCore::TriggerDashHit
+BE::BattleCore::TriggerDashKnocked
+BE::BattleCore::TriggerDestroy
+BE::BattleCore::TriggerEnemyShieldHit
+BE::BattleCore::TriggerEveryFrame
+BE::BattleCore::TriggerFilter
+BE::BattleCore::TriggerGravityZoneEnter
+BE::BattleCore::TriggerImpact
+BE::BattleCore::TriggerInjured
+BE::BattleCore::TriggerItemCollectingStarted
+BE::BattleCore::TriggerKnocked
+BE::BattleCore::TriggerMethods
+BE::BattleCore::TriggerOnce
+BE::BattleCore::TriggerPortalUse
+BE::BattleCore::TriggerPriority
+BE::BattleCore::TriggerRevived
+BE::BattleCore::TriggerUnderground
+BE::BattleCore::TriggerUnhooked
+BE::BattleCore::TriggerUnitLifeState
+BE::BattleCore::TriggerWeaponHit
+BE::BattleCore::TriggerWeaponOverheating
+BE::BattleCore::TriggerWeaponWarm
+BE::BattleCore::Turret
+BE::BattleCore::TurretMethods
+BE::BattleCore::TutorialBattleStartedEvent
+BE::BattleCore::TutorialDirector
+BE::BattleCore::TutorialObjectMarker
+BE::BattleCore::Unit
+BE::BattleCore::UnitMethods
+BE::BattleCore::UnitTombstone
+BE::BattleCore::ViewManager
+BE::BattleCore::Visible
+BE::BattleCore::VisibleFollower
+BE::BattleCore::VisibleGeometry
+BE::BattleCore::VisionMethods
+BE::BattleCore::Visioner
+BE::BattleCore::Weapon
+BE::BattleCore::WeaponWithStock
+BE::BattleCore::ZombieDirector
+BE::BattleCore::ZombieMethods
+BE::BattleCore::ZombieNest
+BE::BattleCore::ZombieSpawnZone
+BE::BotTemplateId
+BE::ErrorTracker
+BE::MatchFlow::Battle
+BE::MatchFlow::Canceling
+BE::MatchFlow::DropScreening
+BE::MatchFlow::Finished
+BE::MatchFlow::Joining
+BE::MatchFlow::JoiningCustomLobbyMatch
+BE::MatchFlow::LoadingLevel
+BE::MatchFlow::PreparingNewbie
+BE::MatchFlow::Search
+BE::MatchFlow::StartingCustomLobbyMatch
+BE::MatchFlow::TeamLeaderSearch
+BE::MatchFlow::TeamMemberSearch
+BE::MatchFlow::WaitForPredefinedMatch
+BE::UnitType
+ZF3::EventBus
+bool
+const BE::Events::SpectatorWantToLeaveMatch &
+const BEMatchProtocol::BattleStarted &
+const BEMatchProtocol::DropStateStarted &
+const BEMatchProtocol::DropStateTimer &
+const BEMatchProtocol::JoinMatchResponse &
+const BEMatchProtocol::PlayLocalBattle &
+const BEMetaProtocol::GameResultEvent &
+const BEMetaProtocol::GetCurrentMatch_Response &
+const BEMetaProtocol::MatchFoundEvent &
+const BEMetaProtocol::OkResponse &
+const BEMetaProtocol::SearchMatch_Response &
+const BEMetaProtocol::StartNewbieGame_Response &
+const BEMetaProtocol::StartTeamMatch_Response &
+float
+glm::tvec2<float, glm::highp>
+int
+jet::Entities
+std::map<unsigned int, bool>
+std::optional<glm::tvec2<float, glm::highp>>
+std::optional<std::string>
+std::variant<std::monostate, BE::BattleCore::SpeechBubbleId, BE::BattleCore::StickerDef, BE::BattleCore::SprayDef>
+std::vector<BE::BattleCore::ClientPacket<BE::BattleCore::AbilPacket>>
+std::vector<BE::BattleCore::ClientPacket<BE::BattleCore::AuthPacket>>
+std::vector<BE::BattleCore::ClientPacket<BE::BattleCore::CustomCommandPacket>>
+std::vector<BE::BattleCore::ClientPacket<BE::BattleCore::InputPacket>>
+std::vector<BE::BattleCore::ClientPacket<BE::BattleCore::ShootPacket>>
+std::vector<BE::BattleCore::MovePacket>
+std::vector<BE::BattleCore::OnContactChanged>
+std::vector<BE::BattleCore::OnCreateBotRequest>
+std::vector<BE::BattleCore::OnIncomingMatchPacket>
+std::vector<BE::BattleCore::OnPlayerShouldBeDisconnected>
+std::vector<BE::BattleCore::OnRegisterPlayerRequest>
+std::vector<BE::BattleCore::OnRegisterSpectatorRequest>
+std::vector<BE::BattleCore::OnSandboxCommand>
+std::vector<BE::BattleCore::SpectatorCommand>
+std::vector<BE::BattleCore::StateSyncPacket>
+std::vector<BE::BattleCore::TracePoint>
+std::vector<BE::BattleCore::TutorialBattleStartedEvent>
+std::vector<BE::VisibilityArea::HighlightPolygon>
+std::vector<glm::tvec2<float, glm::highp>>
+std::vector<jet::Entity>
+std::vector<std::vector<std::string>>
+std::vector<unsigned int>
+unsigned char
+unsigned int
+unsigned long long

@@ -1,0 +1,103 @@
+=== ZFAVAudioPlayerDelegate (9 methods) ===
+-[ZFAVAudioPlayerDelegate .cxx_construct]  0x1037ee370
+-[ZFAVAudioPlayerDelegate .cxx_destruct]  0x1037ee314
+-[ZFAVAudioPlayerDelegate audioPlayerDecodeErrorDidOccur:error:]  0x1037ee034
+-[ZFAVAudioPlayerDelegate audioPlayerDidFinishPlaying:successfully:]  0x1037ee030
+-[ZFAVAudioPlayerDelegate callOnFinished]  0x1037ee018
+-[ZFAVAudioPlayerDelegate dealloc]  0x1037edf70
+-[ZFAVAudioPlayerDelegate init:player:userPlayState:]  0x1037ede60
+-[ZFAVAudioPlayerDelegate onAudioSessionEvent:]  0x1037ee1b8
+-[ZFAVAudioPlayerDelegate player]  0x1037ee308
+
+=== ZFApplicationDelegate (18 methods) ===
+-[ZFApplicationDelegate .cxx_destruct]  0x10373d898
+-[ZFApplicationDelegate application:continueUserActivity:restorationHandler:]  0x10373d5f4
+-[ZFApplicationDelegate application:didFailToRegisterForRemoteNotificationsWithError:]  0x10373d3a0
+-[ZFApplicationDelegate application:didFinishLaunchingWithOptions:]  0x10373c928
+-[ZFApplicationDelegate application:didReceiveLocalNotification:]  0x10373d004
+-[ZFApplicationDelegate application:didReceiveRemoteNotification:fetchCompletionHandler:]  0x10373d114
+-[ZFApplicationDelegate application:didRegisterForRemoteNotificationsWithDeviceToken:]  0x10373d29c
+-[ZFApplicationDelegate application:didRegisterUserNotificationSettings:]  0x10373d218
+-[ZFApplicationDelegate application:openURL:options:]  0x10373d484
+-[ZFApplicationDelegate applicationDidBecomeActive:]  0x10373cfbc
+-[ZFApplicationDelegate applicationWillResignActive:]  0x10373cf74
+-[ZFApplicationDelegate applicationWillTerminate:]  0x10373cec0
+-[ZFApplicationDelegate onAudioSessionInterruption:]  0x10373d67c
+-[ZFApplicationDelegate onUbiquitousKeyValueStoreDidChangeExternally:]  0x10373d78c
+-[ZFApplicationDelegate setViewController:]  0x10373d884
+-[ZFApplicationDelegate setWindow:]  0x10373d860
+-[ZFApplicationDelegate viewController]  0x10373d874
+-[ZFApplicationDelegate window]  0x10373d850
+
+=== ZFIosHttpDelegate (15 methods) ===
+-[ZFIosHttpDelegate .cxx_construct]  0x103749e00
+-[ZFIosHttpDelegate .cxx_destruct]  0x103749d78
+-[ZFIosHttpDelegate URLSession:dataTask:didReceiveData:]  0x103749298
+-[ZFIosHttpDelegate URLSession:dataTask:didReceiveResponse:completionHandler:]  0x1037490ec
+-[ZFIosHttpDelegate URLSession:task:didCompleteWithError:]  0x103749450
+-[ZFIosHttpDelegate URLSession:task:didReceiveChallenge:completionHandler:]  0x103749784
+-[ZFIosHttpDelegate URLSession:task:willPerformHTTPRedirection:newRequest:completionHandler:]  0x1037496c4
+-[ZFIosHttpDelegate cancel]  0x103748d1c
+-[ZFIosHttpDelegate fireCallback]  0x1037498fc
+-[ZFIosHttpDelegate followRedirects]  0x103749d50
+-[ZFIosHttpDelegate ignoreSslErrors]  0x103749d64
+-[ZFIosHttpDelegate init]  0x103748cd8
+-[ZFIosHttpDelegate setFollowRedirects:]  0x103749d5c
+-[ZFIosHttpDelegate setIgnoreSslErrors:]  0x103749d70
+-[ZFIosHttpDelegate startRequest:withCallback:policy:threadType:services:timeout:startTime:]  0x103748d24
+
+=== ZFStoreKitWorker (29 methods) ===
+-[ZFStoreKitWorker .cxx_destruct]  0x10371b980
+-[ZFStoreKitWorker completeTransaction:]  0x10371a8c4
+-[ZFStoreKitWorker deferredPayments]  0x10371b960
+-[ZFStoreKitWorker deferredTransactions]  0x10371b954
+-[ZFStoreKitWorker delegate]  0x10371b918
+-[ZFStoreKitWorker init:]  0x1037192b0
+-[ZFStoreKitWorker notifyStoreLocale:]  0x103719574
+-[ZFStoreKitWorker onFailedTransaction:]  0x10371ace4
+-[ZFStoreKitWorker onRestoredTransaction:]  0x10371b07c
+-[ZFStoreKitWorker onSucceededTransaction:]  0x10371a940
+-[ZFStoreKitWorker paymentQueue:restoreCompletedTransactionsFailedWithError:]  0x10371b840
+-[ZFStoreKitWorker paymentQueue:shouldAddStorePayment:forProduct:]  0x10371a7a4
+-[ZFStoreKitWorker paymentQueue:updatedTransactions:]  0x10371a548
+-[ZFStoreKitWorker paymentQueueDidChangeStorefront:]  0x1037199d0
+-[ZFStoreKitWorker paymentQueueRestoreCompletedTransactionsFinished:]  0x10371b7b8
+-[ZFStoreKitWorker products]  0x10371b920
+-[ZFStoreKitWorker productsRequest]  0x10371b92c
+-[ZFStoreKitWorker productsRequest:didReceiveResponse:]  0x103719b2c
+-[ZFStoreKitWorker readyForExternalPurchases]  0x10371b96c
+-[ZFStoreKitWorker refreshReceipt]  0x103719484
+-[ZFStoreKitWorker refreshRequest]  0x10371b940
+-[ZFStoreKitWorker request:didFailWithError:]  0x10371a234
+-[ZFStoreKitWorker requestDidFinish:]  0x10371b420
+-[ZFStoreKitWorker requestProducts:]  0x103719360
+-[ZFStoreKitWorker requestStorefront]  0x10371976c
+-[ZFStoreKitWorker restoreCompletedTransactions]  0x103719528
+-[ZFStoreKitWorker setProductsRequest:]  0x10371b934
+-[ZFStoreKitWorker setReadyForExternalPurchases:]  0x10371b978
+-[ZFStoreKitWorker setRefreshRequest:]  0x10371b948
+
+=== ZFViewController (22 methods) ===
+-[ZFViewController .cxx_construct]  0x1037401b0
+-[ZFViewController .cxx_destruct]  0x103740148
+-[ZFViewController authorizationController:didCompleteWithAuthorization:]  0x101a294a0
+-[ZFViewController authorizationController:didCompleteWithError:]  0x101a29540
+-[ZFViewController cleanup]  0x10373ec0c
+-[ZFViewController dealloc]  0x10373eb78
+-[ZFViewController init]  0x10373e798
++[ZFViewController instance]  0x10374006c
+-[ZFViewController mglkView:drawInRect:]  0x10373ed18
+-[ZFViewController preferredScreenEdgesDeferringSystemGestures]  0x10373efdc
+-[ZFViewController prefersStatusBarHidden]  0x10373efd4
+-[ZFViewController presentationAnchorForAuthorizationController:]  0x101a295a8
+-[ZFViewController resetTouches]  0x10373ff9c
++[ZFViewController resetTouches]  0x103740060
+-[ZFViewController startAppleSignInWithCompletion:]  0x101a293c4
+-[ZFViewController touchesBegan:withEvent:]  0x10373efe4
+-[ZFViewController touchesCancelled:withEvent:]  0x10373fce0
+-[ZFViewController touchesEnded:withEvent:]  0x10373f8f8
+-[ZFViewController touchesMoved:withEvent:]  0x10373f674
+-[ZFViewController viewDidLoad]  0x10373e844
+-[ZFViewController viewWillAppear:]  0x103740078
+-[ZFViewController viewWillDisappear:]  0x1037400e0
+

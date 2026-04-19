@@ -22,6 +22,7 @@
 | &nbsp;&nbsp;↳ [game-context/save-storage](game-context/save-storage.ru.md) | Локальный `ZF3::IPreferences` → NSUserDefaults; iCloud KV sync; **шифрования save-файла нет**, CRC тоже нет |
 | &nbsp;&nbsp;↳ [game-context/iap](game-context/iap.ru.md) | `ZFStoreKitWorker`: StoreKit 1, чек base64 на сервер, `finishTransaction` после grant'а |
 | &nbsp;&nbsp;↳ [game-context/dev-menu](game-context/dev-menu.ru.md) | C++-исходники dev-меню в релизе (`PlayDebugScreen`, `MetaDebugScreen`, `DebugCharacterScreen`, `DebugOffersScreen`) с кнопками HACK THE GAME / JOIN PLAYTEST; runtime entry-point **не идентифицирован** (предыдущая версия ошибочно называла `feature_debug_switch`, который на самом деле Pangle-SDK property) |
+| &nbsp;&nbsp;↳ [game-context/classes](game-context/classes/) | Полный инвентарь: 5 игровых Obj-C классов ZF* (93 метода) · 722 C++-типа · ~600 символов `BE::BattleCore::*` · 188 специализаций `OnComponentFieldSyncedImpl<...>` · 11 серверных shot-validation предикатов |
 
 ## Главное одним абзацем
 

@@ -136,3 +136,14 @@ Assertion GNS-cert-store'а по `0x103f23c79` — `V_stristr( STEAMNETWORKINGSO
 | OpenSSL 3.x | Бандлен для GNS / libssl |
 
 Ни Nakama, ни Playfab, ни Photon — ZeptoLab держит свой бэкенд.
+
+## 12. Инвентарь классов и методов
+
+Полное перечисление всех runtime-типов и Obj-C методов, экспортируемых бинарником, лежит в [classes/](classes/):
+- 5 игровых Obj-C классов (93 метода) — iOS platform glue
+- 722 уникальных C++-типа через `ctti::pretty_function`
+- ~600 символов `BE::BattleCore::*` (компоненты, сервисы, события, enum'ы, триггеры)
+- 188 специализаций `OnComponentFieldSyncedImpl<...>` — авторитетный список реплицируемых сервером полей
+- 11 предикатов `ShootIntentValidationTest`, раскрывающих серверную валидацию выстрелов
+
+Полный разбор: [classes/README.ru.md](classes/README.ru.md).
