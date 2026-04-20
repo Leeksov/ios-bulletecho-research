@@ -59,7 +59,7 @@ feature_debug_switch                 @ 0x10426982d   (selector)
 setFeature_debug_switch:             @ 0x1042cff70   (setter)
 ```
 
-Было неверно. Runtime-проверка (через [tweak/](../tweak/README.ru.md)) показала, что property принадлежит Pangle-SDK-классам **`PAGFeatureCenter`** и **`PAGFeatureDurationModel`** — это внутренний debug-тоггл Pangle-рекламы, не гейт игры. Его флип не открывает `PlayDebugScreen` / `MetaDebugScreen`.
+Было неверно. Runtime-инструментация показала, что property принадлежит Pangle-SDK-классам **`PAGFeatureCenter`** и **`PAGFeatureDurationModel`** — это внутренний debug-тоггл Pangle-рекламы, не гейт игры. Его флип не открывает `PlayDebugScreen` / `MetaDebugScreen`.
 
 Реальным гейтом правдоподобно может быть:
 

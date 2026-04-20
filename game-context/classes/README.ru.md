@@ -30,7 +30,7 @@
 
 Ключевые селекторы для анализа трафика и твиков:
 
-- [`-[ZFIosHttpDelegate startRequest:withCallback:policy:threadType:services:timeout:startTime:]`](objc_game.txt#L47) — точка входа для каждого исходящего запроса (возвращает C++-структуру через x8, **не** swizzle'ить напрямую — см. [tweak/Tweak.mm](../../tweak/Tweak.mm))
+- [`-[ZFIosHttpDelegate startRequest:withCallback:policy:threadType:services:timeout:startTime:]`](objc_game.txt#L47) — точка входа для каждого исходящего запроса (возвращает C++-структуру через x8, **не** swizzle'ить напрямую — хукать колбэки `URLSession` ниже)
 - [`-[ZFIosHttpDelegate URLSession:dataTask:didReceiveResponse:completionHandler:]`](objc_game.txt#L36) / `:didReceiveData:` — точка перехвата ответов
 - [`-[ZFStoreKitWorker onSucceededTransaction:]`](objc_game.txt#L59) / `onFailedTransaction:` / `onRestoredTransaction:` — результат IAP
 - [`+[ZFViewController instance]`](objc_game.txt#L88) — доступ к singleton
@@ -203,7 +203,7 @@ C++-singleton'ы, выставляющие публичный API (именов�
 - **`VisionMethods`** / **`PrecalculatedVisibilityMethods`** / **`RevealMethods`** — поверхность для воллхака
 - **`ShootMethods`** + **`ShootIntentCheckService`** — выстрелы валидируются сервером
 - **`HearingMethods`** + **`AudibleEvent`** — что могут слышать враги
-- **`GrassMethods`**, **`FireMethods`** — маскировка травой / огненные трейсы (переопределяемы через JSON, см. [../../tweak/json-keys.ru.md](../../tweak/json-keys.ru.md))
+- **`GrassMethods`**, **`FireMethods`** — маскировка травой / огненные трейсы (переопределяемы через JSON-конфиг)
 
 ### Test-предикаты (серверная валидация)
 

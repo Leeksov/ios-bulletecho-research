@@ -59,7 +59,7 @@ feature_debug_switch                 @ 0x10426982d   (selector)
 setFeature_debug_switch:             @ 0x1042cff70   (setter)
 ```
 
-That was wrong. Runtime checks (via the [tweak/](../tweak/README.md)) confirm this property lives on Pangle SDK classes **`PAGFeatureCenter`** and **`PAGFeatureDurationModel`** — it is Pangle's *internal* ad-SDK debug toggle, not a Bullet Echo gate. Flipping it does not open `PlayDebugScreen` / `MetaDebugScreen`.
+That was wrong. Runtime instrumentation confirms this property lives on Pangle SDK classes **`PAGFeatureCenter`** and **`PAGFeatureDurationModel`** — it is Pangle's *internal* ad-SDK debug toggle, not a Bullet Echo gate. Flipping it does not open `PlayDebugScreen` / `MetaDebugScreen`.
 
 The real gate is plausibly one of:
 

@@ -30,7 +30,7 @@ Full selector list with addresses: [objc_game.txt](objc_game.txt).
 
 Noteworthy selectors for traffic analysis and tweaking:
 
-- [`-[ZFIosHttpDelegate startRequest:withCallback:policy:threadType:services:timeout:startTime:]`](objc_game.txt#L47) — entry point for every outbound request (returns a C++ struct via x8, do **not** swizzle directly — see [tweak/Tweak.mm](../../tweak/Tweak.mm))
+- [`-[ZFIosHttpDelegate startRequest:withCallback:policy:threadType:services:timeout:startTime:]`](objc_game.txt#L47) — entry point for every outbound request (returns a C++ struct via x8, do **not** swizzle directly — hook the `URLSession` callbacks below instead)
 - [`-[ZFIosHttpDelegate URLSession:dataTask:didReceiveResponse:completionHandler:]`](objc_game.txt#L36) / `:didReceiveData:` — response sniff point
 - [`-[ZFStoreKitWorker onSucceededTransaction:]`](objc_game.txt#L59) / `onFailedTransaction:` / `onRestoredTransaction:` — IAP result surface
 - [`+[ZFViewController instance]`](objc_game.txt#L88) — singleton accessor
@@ -203,7 +203,7 @@ Each is the entry point to mutate / query a feature area. For cheat purposes, th
 - **`VisionMethods`** / **`PrecalculatedVisibilityMethods`** / **`RevealMethods`** — the wallhack surface
 - **`ShootMethods`** + **`ShootIntentCheckService`** — shots are server-validated
 - **`HearingMethods`** + **`AudibleEvent`** — what enemies can hear from you
-- **`GrassMethods`**, **`FireMethods`** — foliage concealment / fire traces (overridable via JSON, see [../../tweak/json-keys.md](../../tweak/json-keys.md))
+- **`GrassMethods`**, **`FireMethods`** — foliage concealment / fire traces (overridable via JSON config)
 
 ### Test predicates (server-side validation)
 
